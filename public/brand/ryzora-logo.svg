@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 140" role="img" aria-label="RYZORA">
+  <!-- Placeholder wordmark. Replace this file with the official supplied RYZORA logo (same path). -->
+  <g fill="#111111">
+    <path d="M22 26h116l-22 24H78l54 42-24 24H24l22-24h44L36 50z" />
+  </g>
+  <text x="166" y="96" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="86" fill="#111111" textLength="376" lengthAdjust="spacingAndGlyphs"><tspan font-weight="800">RYZ</tspan><tspan font-weight="300">ORA</tspan></text>
+</svg>
